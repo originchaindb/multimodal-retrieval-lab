@@ -19,11 +19,16 @@ jobs:
       - name: Check source and recorded results
         run: |
           node --check lab.mjs
+          node --check benchmark/encode.mjs
+          node --check benchmark/catalog.mjs
+          node --test benchmark/catalog.test.mjs
           node --check site/replay.js
           node filter.mjs | diff - filter-output.txt
           cmp six.json six-replay.json
           python -B -m unittest discover -s verification
           python -B verification/replay.py
+          python -B verification/catalog.py
+          python -B verification/example.py --collection slate
       - name: Build the offline replay
         run: node build.mjs
       - name: Verify desktop and mobile interactions
