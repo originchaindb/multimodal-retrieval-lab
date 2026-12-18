@@ -1,0 +1,7 @@
+{
+  "name": "originchaindb-lab-browser-tests",
+  "private": true,
+  "devDependencies": {
+    "playwright": "1.60.0"
+  }
+}

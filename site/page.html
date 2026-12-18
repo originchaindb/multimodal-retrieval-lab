@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Multimodal database lab · OriginChainDB</title>
+<meta name="description" content="Explore recorded OriginChainDB image search results with CLIP embeddings. Change query and collection, then compare database filtering to a fixed cutoff.">
+<style>__STYLE__</style>
+</head>
+<body>
+<header><div class="wrap top"><a class="brand" href="https://originchaindb.com/" target="_blank" rel="noopener noreferrer">__LOGO__ OriginChainDB</a><div class="tools"><a href="https://originchaindb.com/academy/#3502" target="_blank" rel="noopener noreferrer">Academy ↗</a><a href="https://github.com/originchaindb/multimodal-retrieval-lab" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></header>
+<main class="wrap">
+<div class="heading"><div><div class="eyebrow"><i></i> Recorded experiment &nbsp; / &nbsp; 18 Dec 2026</div>
+<h1>Multimodal retrieval lab</h1>
+<p>Try a search, check the closest image and see what a filter changes.</p></div><button id="reset" type="button">↺ &nbsp;Reset</button></div>
+<nav aria-label="Experiment"><button type="button" aria-pressed="true" id="show-images" aria-controls="images">01 &nbsp; Image search</button><button type="button" aria-pressed="false" id="show-depth" aria-controls="depth">02 &nbsp; Filter order</button></nav>
+<noscript>Enable JavaScript to explore the saved results. The GitHub link above has the underlying data.</noscript>
+<section class="panel" id="images" aria-label="Text to image search">
+<div class="inputs">
+<label for="query">Text query</label><select id="query"></select>
+<fieldset><legend>Image collection</legend><div class="grid" id="filters"></div></fieldset>
+<p class="hint">CLIP encoded the images and prompts. OriginChainDB ranked the supplied vectors by cosine similarity.</p>
+</div>
+<div class="results" role="region" aria-live="polite" aria-label="Image rankings">
+<div class="resultTop"><h2 id="lead"></h2><span class="tag" id="tag"></span></div>
+<p class="summary" id="summary"></p>
+<div class="table-head"><span>Image ID</span><span>Cosine score</span></div>
+<ol id="ranks"></ol>
+<p class="caption" id="caption"></p>
+</div>
+</section>
+<section class="panel" id="depth" aria-label="Filter order" hidden>
+<div class="inputs">
+<fieldset><legend>Candidate limit</legend><div class="grid" id="limits"></div></fieldset>
+<p class="hint">Thirty synthetic vectors have a known order. The green collection contains only the items at positions 8, 13 and 21.</p>
+</div>
+<div class="results" role="region" aria-live="polite" aria-label="Filter comparison">
+<h2 id="depthTitle"></h2><p class="summary" id="depthSummary"></p>
+<div id="slots" aria-hidden="true"></div>
+<div class="key"><span>● Eligible</span><span>▧ Selected first</span><span>□ Outside cutoff</span></div>
+<div class="compare"><div><h3>Filter in the database request</h3><p id="early"></p></div><div><h3>Filter after the cutoff</h3><p id="late"></p></div></div>
+<p class="caption">The request asked for the best three green items. A category filter alone cannot enforce user access.</p>
+</div>
+</section>
+<div class="notes">
+<div><h3>What was tested</h3><p>Two fresh local databases returned identical results. The 24 image rankings matched an exhaustive cosine calculation within 0.000001. The separate filter test uses 30 synthetic vectors.</p></div>
+<div><h3>How to read this demo</h3><p>This page replays saved results from an engineering build. It makes no live database calls. Scores measure similarity. They cannot establish accuracy, speed or market leadership.</p></div>
+</div>
+<footer><span>OriginChainDB &nbsp;/&nbsp; Developer experiments</span><div class="tools"><a id="guide" href="https://blogs.originchaindb.com/multimodal-database-image-text-search-clip/" target="_blank" rel="noopener noreferrer">Method ↗</a><a href="https://github.com/originchaindb/multimodal-retrieval-lab/blob/main/verification/local-result.json" target="_blank" rel="noopener noreferrer">Raw results ↗</a></div></footer>
+</main>
+<script id="record" type="application/json">__DATA__</script>
+<script>__LOGIC__</script>
+</body>
+</html>

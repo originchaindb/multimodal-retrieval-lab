@@ -1,0 +1,170 @@
+[
+  {
+    "q": "an airport seen from above",
+    "target": "airport.jpg",
+    "dim": 512,
+    "ranked": [
+      [
+        "airport.jpg",
+        0.2252923361168539
+      ],
+      [
+        "corgi.jpg",
+        0.19673809709040185
+      ],
+      [
+        "butterfly.jpg",
+        0.19029747791256016
+      ],
+      [
+        "cats.jpg",
+        0.18185049262777947
+      ],
+      [
+        "bread.png",
+        0.15969770355588395
+      ]
+    ],
+    "first": true
+  },
+  {
+    "q": "a loaf of bread",
+    "target": "bread.png",
+    "dim": 512,
+    "ranked": [
+      [
+        "bread.png",
+        0.29608925812159664
+      ],
+      [
+        "corgi.jpg",
+        0.23333866458469088
+      ],
+      [
+        "cats.jpg",
+        0.21517585649233117
+      ],
+      [
+        "butterfly.jpg",
+        0.18441576606740373
+      ],
+      [
+        "airport.jpg",
+        0.11949603640870943
+      ]
+    ],
+    "first": true
+  },
+  {
+    "q": "an insect with colorful wings",
+    "target": "butterfly.jpg",
+    "dim": 512,
+    "ranked": [
+      [
+        "butterfly.jpg",
+        0.2755357763320332
+      ],
+      [
+        "airport.jpg",
+        0.22885920204294252
+      ],
+      [
+        "corgi.jpg",
+        0.19328476512450873
+      ],
+      [
+        "cats.jpg",
+        0.1838821239051815
+      ],
+      [
+        "bread.png",
+        0.15196459309123744
+      ]
+    ],
+    "first": true
+  },
+  {
+    "q": "two cats",
+    "target": "cats.jpg",
+    "dim": 512,
+    "ranked": [
+      [
+        "cats.jpg",
+        0.27622844135313174
+      ],
+      [
+        "corgi.jpg",
+        0.18674193558819538
+      ],
+      [
+        "butterfly.jpg",
+        0.18601303793465435
+      ],
+      [
+        "bread.png",
+        0.17551234759710943
+      ],
+      [
+        "airport.jpg",
+        0.16743277447187363
+      ]
+    ],
+    "first": true
+  },
+  {
+    "q": "a small dog with short legs",
+    "target": "corgi.jpg",
+    "dim": 512,
+    "ranked": [
+      [
+        "corgi.jpg",
+        0.26808382010467285
+      ],
+      [
+        "cats.jpg",
+        0.1857702239817632
+      ],
+      [
+        "bread.png",
+        0.17088675536045708
+      ],
+      [
+        "butterfly.jpg",
+        0.17049541715178457
+      ],
+      [
+        "airport.jpg",
+        0.16296102439661142
+      ]
+    ],
+    "first": true
+  },
+  {
+    "q": "a red bicycle",
+    "target": null,
+    "dim": 512,
+    "ranked": [
+      [
+        "corgi.jpg",
+        0.221346758541574
+      ],
+      [
+        "butterfly.jpg",
+        0.21108832049432147
+      ],
+      [
+        "cats.jpg",
+        0.1939355492251771
+      ],
+      [
+        "airport.jpg",
+        0.18996017167074683
+      ],
+      [
+        "bread.png",
+        0.18717695138107493
+      ]
+    ],
+    "first": false
+  }
+]

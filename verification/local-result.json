@@ -1,0 +1,997 @@
+{
+  "server_sha256": "d03cc9eb766898fa81b07d74619195df4987e37c0e234a068608602dd70eaaad",
+  "lab_sha256": "08bf4f446e33f0d4a43d7bc9a664d2b19a535be973aaab40ae0b31be2a4147d2",
+  "mode": "temporary local database",
+  "images": {
+    "signed_out_http_status": 401,
+    "cases": [
+      {
+        "q": "an airport seen from above",
+        "target_in_full_corpus": "airport.jpg",
+        "collection": null,
+        "k": 5,
+        "actual": [
+          {
+            "id": "airport.jpg",
+            "score": 0.2252924
+          },
+          {
+            "id": "corgi.jpg",
+            "score": 0.19673815
+          },
+          {
+            "id": "butterfly.jpg",
+            "score": 0.19029759
+          },
+          {
+            "id": "cats.jpg",
+            "score": 0.18185055
+          },
+          {
+            "id": "bread.png",
+            "score": 0.15969773
+          }
+        ],
+        "expected": [
+          {
+            "id": "airport.jpg",
+            "score": 0.22529241260240948
+          },
+          {
+            "id": "corgi.jpg",
+            "score": 0.1967381248137855
+          },
+          {
+            "id": "butterfly.jpg",
+            "score": 0.19029758088829274
+          },
+          {
+            "id": "cats.jpg",
+            "score": 0.18185053401942983
+          },
+          {
+            "id": "bread.png",
+            "score": 0.1596977096270687
+          }
+        ],
+        "max_error": 2.5186214502870286e-08
+      },
+      {
+        "q": "an airport seen from above",
+        "target_in_full_corpus": "airport.jpg",
+        "collection": "pets",
+        "k": 2,
+        "actual": [
+          {
+            "id": "corgi.jpg",
+            "score": 0.19673815
+          },
+          {
+            "id": "cats.jpg",
+            "score": 0.18185055
+          }
+        ],
+        "expected": [
+          {
+            "id": "corgi.jpg",
+            "score": 0.1967381248137855
+          },
+          {
+            "id": "cats.jpg",
+            "score": 0.18185053401942983
+          }
+        ],
+        "max_error": 2.5186214502870286e-08
+      },
+      {
+        "q": "an airport seen from above",
+        "target_in_full_corpus": "airport.jpg",
+        "collection": "other",
+        "k": 2,
+        "actual": [
+          {
+            "id": "airport.jpg",
+            "score": 0.2252924
+          },
+          {
+            "id": "butterfly.jpg",
+            "score": 0.19029759
+          }
+        ],
+        "expected": [
+          {
+            "id": "airport.jpg",
+            "score": 0.22529241260240948
+          },
+          {
+            "id": "butterfly.jpg",
+            "score": 0.19029758088829274
+          }
+        ],
+        "max_error": 1.260240947709157e-08
+      },
+      {
+        "q": "an airport seen from above",
+        "target_in_full_corpus": "airport.jpg",
+        "collection": "absent",
+        "k": 2,
+        "actual": [],
+        "expected": [],
+        "max_error": 0.0
+      },
+      {
+        "q": "a loaf of bread",
+        "target_in_full_corpus": "bread.png",
+        "collection": null,
+        "k": 5,
+        "actual": [
+          {
+            "id": "bread.png",
+            "score": 0.29608914
+          },
+          {
+            "id": "corgi.jpg",
+            "score": 0.23333856
+          },
+          {
+            "id": "cats.jpg",
+            "score": 0.2151758
+          },
+          {
+            "id": "butterfly.jpg",
+            "score": 0.1844158
+          },
+          {
+            "id": "airport.jpg",
+            "score": 0.119496025
+          }
+        ],
+        "expected": [
+          {
+            "id": "bread.png",
+            "score": 0.2960891543569174
+          },
+          {
+            "id": "corgi.jpg",
+            "score": 0.23333860682117555
+          },
+          {
+            "id": "cats.jpg",
+            "score": 0.21517582188046688
+          },
+          {
+            "id": "butterfly.jpg",
+            "score": 0.18441579422081417
+          },
+          {
+            "id": "airport.jpg",
+            "score": 0.11949603055665227
+          }
+        ],
+        "max_error": 4.682117554777321e-08
+      },
+      {
+        "q": "a loaf of bread",
+        "target_in_full_corpus": "bread.png",
+        "collection": "pets",
+        "k": 2,
+        "actual": [
+          {
+            "id": "corgi.jpg",
+            "score": 0.23333856
+          },
+          {
+            "id": "cats.jpg",
+            "score": 0.2151758
+          }
+        ],
+        "expected": [
+          {
+            "id": "corgi.jpg",
+            "score": 0.23333860682117555
+          },
+          {
+            "id": "cats.jpg",
+            "score": 0.21517582188046688
+          }
+        ],
+        "max_error": 4.682117554777321e-08
+      },
+      {
+        "q": "a loaf of bread",
+        "target_in_full_corpus": "bread.png",
+        "collection": "other",
+        "k": 2,
+        "actual": [
+          {
+            "id": "bread.png",
+            "score": 0.29608914
+          },
+          {
+            "id": "butterfly.jpg",
+            "score": 0.1844158
+          }
+        ],
+        "expected": [
+          {
+            "id": "bread.png",
+            "score": 0.2960891543569174
+          },
+          {
+            "id": "butterfly.jpg",
+            "score": 0.18441579422081417
+          }
+        ],
+        "max_error": 1.4356917432678529e-08
+      },
+      {
+        "q": "a loaf of bread",
+        "target_in_full_corpus": "bread.png",
+        "collection": "absent",
+        "k": 2,
+        "actual": [],
+        "expected": [],
+        "max_error": 0.0
+      },
+      {
+        "q": "an insect with colorful wings",
+        "target_in_full_corpus": "butterfly.jpg",
+        "collection": null,
+        "k": 5,
+        "actual": [
+          {
+            "id": "butterfly.jpg",
+            "score": 0.2755359
+          },
+          {
+            "id": "airport.jpg",
+            "score": 0.22885932
+          },
+          {
+            "id": "corgi.jpg",
+            "score": 0.1932848
+          },
+          {
+            "id": "cats.jpg",
+            "score": 0.18388213
+          },
+          {
+            "id": "bread.png",
+            "score": 0.15196463
+          }
+        ],
+        "expected": [
+          {
+            "id": "butterfly.jpg",
+            "score": 0.2755359025311658
+          },
+          {
+            "id": "airport.jpg",
+            "score": 0.22885926071741033
+          },
+          {
+            "id": "corgi.jpg",
+            "score": 0.19328477629607846
+          },
+          {
+            "id": "cats.jpg",
+            "score": 0.18388215047558662
+          },
+          {
+            "id": "bread.png",
+            "score": 0.1519645862376441
+          }
+        ],
+        "max_error": 5.9282589670583974e-08
+      },
+      {
+        "q": "an insect with colorful wings",
+        "target_in_full_corpus": "butterfly.jpg",
+        "collection": "pets",
+        "k": 2,
+        "actual": [
+          {
+            "id": "corgi.jpg",
+            "score": 0.1932848
+          },
+          {
+            "id": "cats.jpg",
+            "score": 0.18388213
+          }
+        ],
+        "expected": [
+          {
+            "id": "corgi.jpg",
+            "score": 0.19328477629607846
+          },
+          {
+            "id": "cats.jpg",
+            "score": 0.18388215047558662
+          }
+        ],
+        "max_error": 2.370392154782408e-08
+      },
+      {
+        "q": "an insect with colorful wings",
+        "target_in_full_corpus": "butterfly.jpg",
+        "collection": "other",
+        "k": 2,
+        "actual": [
+          {
+            "id": "butterfly.jpg",
+            "score": 0.2755359
+          },
+          {
+            "id": "airport.jpg",
+            "score": 0.22885932
+          }
+        ],
+        "expected": [
+          {
+            "id": "butterfly.jpg",
+            "score": 0.2755359025311658
+          },
+          {
+            "id": "airport.jpg",
+            "score": 0.22885926071741033
+          }
+        ],
+        "max_error": 5.9282589670583974e-08
+      },
+      {
+        "q": "an insect with colorful wings",
+        "target_in_full_corpus": "butterfly.jpg",
+        "collection": "absent",
+        "k": 2,
+        "actual": [],
+        "expected": [],
+        "max_error": 0.0
+      },
+      {
+        "q": "two cats",
+        "target_in_full_corpus": "cats.jpg",
+        "collection": null,
+        "k": 5,
+        "actual": [
+          {
+            "id": "cats.jpg",
+            "score": 0.2762285
+          },
+          {
+            "id": "corgi.jpg",
+            "score": 0.18674193
+          },
+          {
+            "id": "butterfly.jpg",
+            "score": 0.18601315
+          },
+          {
+            "id": "bread.png",
+            "score": 0.17551236
+          },
+          {
+            "id": "airport.jpg",
+            "score": 0.16743284
+          }
+        ],
+        "expected": [
+          {
+            "id": "cats.jpg",
+            "score": 0.27622850954388395
+          },
+          {
+            "id": "corgi.jpg",
+            "score": 0.1867419654977479
+          },
+          {
+            "id": "butterfly.jpg",
+            "score": 0.18601314217269663
+          },
+          {
+            "id": "bread.png",
+            "score": 0.1755123576481255
+          },
+          {
+            "id": "airport.jpg",
+            "score": 0.1674328345374939
+          }
+        ],
+        "max_error": 3.54977479077867e-08
+      },
+      {
+        "q": "two cats",
+        "target_in_full_corpus": "cats.jpg",
+        "collection": "pets",
+        "k": 2,
+        "actual": [
+          {
+            "id": "cats.jpg",
+            "score": 0.2762285
+          },
+          {
+            "id": "corgi.jpg",
+            "score": 0.18674193
+          }
+        ],
+        "expected": [
+          {
+            "id": "cats.jpg",
+            "score": 0.27622850954388395
+          },
+          {
+            "id": "corgi.jpg",
+            "score": 0.1867419654977479
+          }
+        ],
+        "max_error": 3.54977479077867e-08
+      },
+      {
+        "q": "two cats",
+        "target_in_full_corpus": "cats.jpg",
+        "collection": "other",
+        "k": 2,
+        "actual": [
+          {
+            "id": "butterfly.jpg",
+            "score": 0.18601315
+          },
+          {
+            "id": "bread.png",
+            "score": 0.17551236
+          }
+        ],
+        "expected": [
+          {
+            "id": "butterfly.jpg",
+            "score": 0.18601314217269663
+          },
+          {
+            "id": "bread.png",
+            "score": 0.1755123576481255
+          }
+        ],
+        "max_error": 7.827303361018778e-09
+      },
+      {
+        "q": "two cats",
+        "target_in_full_corpus": "cats.jpg",
+        "collection": "absent",
+        "k": 2,
+        "actual": [],
+        "expected": [],
+        "max_error": 0.0
+      },
+      {
+        "q": "a small dog with short legs",
+        "target_in_full_corpus": "corgi.jpg",
+        "collection": null,
+        "k": 5,
+        "actual": [
+          {
+            "id": "corgi.jpg",
+            "score": 0.26808384
+          },
+          {
+            "id": "cats.jpg",
+            "score": 0.18577026
+          },
+          {
+            "id": "bread.png",
+            "score": 0.1708868
+          },
+          {
+            "id": "butterfly.jpg",
+            "score": 0.17049551
+          },
+          {
+            "id": "airport.jpg",
+            "score": 0.16296108
+          }
+        ],
+        "expected": [
+          {
+            "id": "corgi.jpg",
+            "score": 0.2680838557901614
+          },
+          {
+            "id": "cats.jpg",
+            "score": 0.1857702648162184
+          },
+          {
+            "id": "bread.png",
+            "score": 0.1708867605237546
+          },
+          {
+            "id": "butterfly.jpg",
+            "score": 0.17049550808181596
+          },
+          {
+            "id": "airport.jpg",
+            "score": 0.1629610784495943
+          }
+        ],
+        "max_error": 3.947624541145167e-08
+      },
+      {
+        "q": "a small dog with short legs",
+        "target_in_full_corpus": "corgi.jpg",
+        "collection": "pets",
+        "k": 2,
+        "actual": [
+          {
+            "id": "corgi.jpg",
+            "score": 0.26808384
+          },
+          {
+            "id": "cats.jpg",
+            "score": 0.18577026
+          }
+        ],
+        "expected": [
+          {
+            "id": "corgi.jpg",
+            "score": 0.2680838557901614
+          },
+          {
+            "id": "cats.jpg",
+            "score": 0.1857702648162184
+          }
+        ],
+        "max_error": 1.579016140063061e-08
+      },
+      {
+        "q": "a small dog with short legs",
+        "target_in_full_corpus": "corgi.jpg",
+        "collection": "other",
+        "k": 2,
+        "actual": [
+          {
+            "id": "bread.png",
+            "score": 0.1708868
+          },
+          {
+            "id": "butterfly.jpg",
+            "score": 0.17049551
+          }
+        ],
+        "expected": [
+          {
+            "id": "bread.png",
+            "score": 0.1708867605237546
+          },
+          {
+            "id": "butterfly.jpg",
+            "score": 0.17049550808181596
+          }
+        ],
+        "max_error": 3.947624541145167e-08
+      },
+      {
+        "q": "a small dog with short legs",
+        "target_in_full_corpus": "corgi.jpg",
+        "collection": "absent",
+        "k": 2,
+        "actual": [],
+        "expected": [],
+        "max_error": 0.0
+      },
+      {
+        "q": "a red bicycle",
+        "target_in_full_corpus": null,
+        "collection": null,
+        "k": 5,
+        "actual": [
+          {
+            "id": "corgi.jpg",
+            "score": 0.22134674
+          },
+          {
+            "id": "butterfly.jpg",
+            "score": 0.2110884
+          },
+          {
+            "id": "cats.jpg",
+            "score": 0.19393557
+          },
+          {
+            "id": "airport.jpg",
+            "score": 0.1899602
+          },
+          {
+            "id": "bread.png",
+            "score": 0.18717693
+          }
+        ],
+        "expected": [
+          {
+            "id": "corgi.jpg",
+            "score": 0.22134673405074168
+          },
+          {
+            "id": "butterfly.jpg",
+            "score": 0.21108838161924934
+          },
+          {
+            "id": "cats.jpg",
+            "score": 0.193935544581156
+          },
+          {
+            "id": "airport.jpg",
+            "score": 0.18996018837486467
+          },
+          {
+            "id": "bread.png",
+            "score": 0.18717691141073675
+          }
+        ],
+        "max_error": 2.541884400186767e-08
+      },
+      {
+        "q": "a red bicycle",
+        "target_in_full_corpus": null,
+        "collection": "pets",
+        "k": 2,
+        "actual": [
+          {
+            "id": "corgi.jpg",
+            "score": 0.22134674
+          },
+          {
+            "id": "cats.jpg",
+            "score": 0.19393557
+          }
+        ],
+        "expected": [
+          {
+            "id": "corgi.jpg",
+            "score": 0.22134673405074168
+          },
+          {
+            "id": "cats.jpg",
+            "score": 0.193935544581156
+          }
+        ],
+        "max_error": 2.541884400186767e-08
+      },
+      {
+        "q": "a red bicycle",
+        "target_in_full_corpus": null,
+        "collection": "other",
+        "k": 2,
+        "actual": [
+          {
+            "id": "butterfly.jpg",
+            "score": 0.2110884
+          },
+          {
+            "id": "airport.jpg",
+            "score": 0.1899602
+          }
+        ],
+        "expected": [
+          {
+            "id": "butterfly.jpg",
+            "score": 0.21108838161924934
+          },
+          {
+            "id": "airport.jpg",
+            "score": 0.18996018837486467
+          }
+        ],
+        "max_error": 1.838075067150946e-08
+      },
+      {
+        "q": "a red bicycle",
+        "target_in_full_corpus": null,
+        "collection": "absent",
+        "k": 2,
+        "actual": [],
+        "expected": [],
+        "max_error": 0.0
+      }
+    ]
+  },
+  "depth": {
+    "database_filter": [
+      {
+        "id": "img-8",
+        "score": 0.75
+      },
+      {
+        "id": "img-13",
+        "score": 0.59375
+      },
+      {
+        "id": "img-21",
+        "score": 0.34375
+      }
+    ],
+    "client_filter": [
+      {
+        "k": 3,
+        "kept": [],
+        "raw": [
+          {
+            "id": "img-1",
+            "score": 0.96875
+          },
+          {
+            "id": "img-2",
+            "score": 0.9375
+          },
+          {
+            "id": "img-3",
+            "score": 0.90625
+          }
+        ]
+      },
+      {
+        "k": 10,
+        "kept": [
+          "img-8"
+        ],
+        "raw": [
+          {
+            "id": "img-1",
+            "score": 0.96875
+          },
+          {
+            "id": "img-2",
+            "score": 0.9375
+          },
+          {
+            "id": "img-3",
+            "score": 0.90625
+          },
+          {
+            "id": "img-4",
+            "score": 0.875
+          },
+          {
+            "id": "img-5",
+            "score": 0.84375
+          },
+          {
+            "id": "img-6",
+            "score": 0.8125
+          },
+          {
+            "id": "img-7",
+            "score": 0.78125
+          },
+          {
+            "id": "img-8",
+            "score": 0.75
+          },
+          {
+            "id": "img-9",
+            "score": 0.71875
+          },
+          {
+            "id": "img-10",
+            "score": 0.6875
+          }
+        ]
+      },
+      {
+        "k": 20,
+        "kept": [
+          "img-8",
+          "img-13"
+        ],
+        "raw": [
+          {
+            "id": "img-1",
+            "score": 0.96875
+          },
+          {
+            "id": "img-2",
+            "score": 0.9375
+          },
+          {
+            "id": "img-3",
+            "score": 0.90625
+          },
+          {
+            "id": "img-4",
+            "score": 0.875
+          },
+          {
+            "id": "img-5",
+            "score": 0.84375
+          },
+          {
+            "id": "img-6",
+            "score": 0.8125
+          },
+          {
+            "id": "img-7",
+            "score": 0.78125
+          },
+          {
+            "id": "img-8",
+            "score": 0.75
+          },
+          {
+            "id": "img-9",
+            "score": 0.71875
+          },
+          {
+            "id": "img-10",
+            "score": 0.6875
+          },
+          {
+            "id": "img-11",
+            "score": 0.65625
+          },
+          {
+            "id": "img-12",
+            "score": 0.625
+          },
+          {
+            "id": "img-13",
+            "score": 0.59375
+          },
+          {
+            "id": "img-14",
+            "score": 0.5625
+          },
+          {
+            "id": "img-15",
+            "score": 0.53125
+          },
+          {
+            "id": "img-16",
+            "score": 0.5
+          },
+          {
+            "id": "img-17",
+            "score": 0.46875
+          },
+          {
+            "id": "img-18",
+            "score": 0.4375
+          },
+          {
+            "id": "img-19",
+            "score": 0.40625
+          },
+          {
+            "id": "img-20",
+            "score": 0.37500003
+          }
+        ]
+      },
+      {
+        "k": 30,
+        "kept": [
+          "img-8",
+          "img-13",
+          "img-21"
+        ],
+        "raw": [
+          {
+            "id": "img-1",
+            "score": 0.96875
+          },
+          {
+            "id": "img-2",
+            "score": 0.9375
+          },
+          {
+            "id": "img-3",
+            "score": 0.90625
+          },
+          {
+            "id": "img-4",
+            "score": 0.875
+          },
+          {
+            "id": "img-5",
+            "score": 0.84375
+          },
+          {
+            "id": "img-6",
+            "score": 0.8125
+          },
+          {
+            "id": "img-7",
+            "score": 0.78125
+          },
+          {
+            "id": "img-8",
+            "score": 0.75
+          },
+          {
+            "id": "img-9",
+            "score": 0.71875
+          },
+          {
+            "id": "img-10",
+            "score": 0.6875
+          },
+          {
+            "id": "img-11",
+            "score": 0.65625
+          },
+          {
+            "id": "img-12",
+            "score": 0.625
+          },
+          {
+            "id": "img-13",
+            "score": 0.59375
+          },
+          {
+            "id": "img-14",
+            "score": 0.5625
+          },
+          {
+            "id": "img-15",
+            "score": 0.53125
+          },
+          {
+            "id": "img-16",
+            "score": 0.5
+          },
+          {
+            "id": "img-17",
+            "score": 0.46875
+          },
+          {
+            "id": "img-18",
+            "score": 0.4375
+          },
+          {
+            "id": "img-19",
+            "score": 0.40625
+          },
+          {
+            "id": "img-20",
+            "score": 0.37500003
+          },
+          {
+            "id": "img-21",
+            "score": 0.34375
+          },
+          {
+            "id": "img-22",
+            "score": 0.31250003
+          },
+          {
+            "id": "img-23",
+            "score": 0.28125
+          },
+          {
+            "id": "img-24",
+            "score": 0.25
+          },
+          {
+            "id": "img-25",
+            "score": 0.21875
+          },
+          {
+            "id": "img-26",
+            "score": 0.18750001
+          },
+          {
+            "id": "img-27",
+            "score": 0.15625
+          },
+          {
+            "id": "img-28",
+            "score": 0.125
+          },
+          {
+            "id": "img-29",
+            "score": 0.09375001
+          },
+          {
+            "id": "img-30",
+            "score": 0.0625
+          }
+        ]
+      }
+    ]
+  }
+}
